@@ -1,0 +1,14 @@
+{
+  "name": "senior-computer-vision-engineer",
+  "description": "A computer vision engineer skill that decides from your data and ships tested code.",
+  "owner": {
+    "name": "Berk Gezgin"
+  },
+  "plugins": [
+    {
+      "name": "senior-computer-vision-engineer",
+      "source": "./",
+      "description": "Dataset analysis, justified model/loss decisions, and tested smp + timm pipelines for segmentation, detection, classification and keypoints."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "senior-computer-vision-engineer",
+  "description": "Analyzes your image dataset, chooses encoder, decoder, pretraining, loss, activation and resolution with evidence from the data, and delivers tested smp + timm training, ONNX export and inference code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Berk Gezgin",
+    "url": "https://github.com/Cestovatels"
+  },
+  "license": "MIT",
+  "keywords": [
+    "computer-vision",
+    "segmentation",
+    "object-detection",
+    "image-classification",
+    "keypoints",
+    "timm",
+    "onnx"
+  ],
+  "homepage": "https://github.com/Cestovatels/senior-computer-vision-engineer",
+  "repository": "https://github.com/Cestovatels/senior-computer-vision-engineer"
+}

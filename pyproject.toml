@@ -1,0 +1,17 @@
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = [
+    "E501",  # long lines are explanatory strings; the formatter handles the code
+    "E731",
+    "E741",
+    "B023",  # closures are consumed inside the same loop iteration
+    "B905",
+    "B007",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore"]

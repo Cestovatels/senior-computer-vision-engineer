@@ -1,0 +1,16 @@
+torch>=2.6
+torchvision>=0.21
+timm>=1.0.29
+segmentation-models-pytorch>=0.6.0
+opencv-python-headless>=4.9
+numpy
+pillow
+pyyaml
+scikit-learn
+scikit-image
+pycocotools
+onnx
+onnxscript
+onnxruntime          # on NVIDIA servers: onnxruntime-gpu
+# COCO-pretrained detection / instance segmentation / keypoint route (train_rfdetr.py):
+# rfdetr[train,loggers]>=1.14
